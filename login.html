@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Dark Mode</title>
+    <!-- Incluyendo Tailwind CSS vía CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 min-h-screen flex items-center justify-center p-4">
+
+    <!-- Contenedor Principal del Login -->
+    <div class="bg-slate-900 border border-slate-800 w-full max-w-md rounded-2xl shadow-2xl overflow-hidden p-8 sm:p-10">
+        
+        <!-- Encabezado -->
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-white tracking-tight">¡Bienvenido de nuevo!</h1>
+            <p class="text-sm text-slate-400 mt-2">Ingresa tus datos para acceder a tu cuenta.</p>
+        </div>
+
+        <!-- Formulario -->
+        <form action="#" method="POST" class="space-y-6">
+            
+            <!-- Campo de Correo Electrónico -->
+            <div>
+                <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Correo electrónico</label>
+                <input type="email" id="email" name="email" required
+                    class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white text-sm placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-200"
+                    placeholder="tucorreo@ejemplo.com">
+            </div>
+
+            <!-- Campo de Contraseña -->
+            <div>
+                <label for="password" class="block text-sm font-medium text-slate-300 mb-2">Contraseña</label>
+                <input type="password" id="password" name="password" required
+                    class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white text-sm placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-200"
+                    placeholder="••••••••">
+            </div>
+
+            <!-- Opciones extra: Recordarme y Olvidé contraseña -->
+            <div class="flex items-center justify-between text-sm">
+                <label class="flex items-center text-slate-400 cursor-pointer">
+                    <input type="checkbox" name="remember" class="w-4 h-4 text-indigo-600 bg-slate-800 border-slate-700 rounded focus:ring-indigo-500">
+                    <span class="ml-2">Recordarme</span>
+                </label>
+                <a href="#" class="text-indigo-400 font-medium hover:text-indigo-300 transition duration-150">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <!-- Botón de Envío -->
+            <button type="submit"
+                class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 px-4 rounded-lg shadow-md hover:shadow-indigo-500/20 transition duration-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-slate-900">
+                Iniciar Sesión
+            </button>
+        </form>
+
+        <!-- Enlace de Registro -->
+        <p class="text-center text-sm text-slate-400 mt-8">
+            ¿No tienes una cuenta? 
+            <a href="#" class="text-indigo-400 font-semibold hover:text-indigo-300 transition duration-150">Regístrate aquí</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
